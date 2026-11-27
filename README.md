@@ -4,6 +4,8 @@
 
 I build hands-on QA projects that demonstrate both **working automation** and the **testing decisions behind it**—coverage design, framework architecture, defect analysis, reporting, and continuous integration.
 
+**[View my current résumé](https://github.com/abuyanovski/resume)** · [LinkedIn](https://linkedin.com/in/AntonB-QA)
+
 ## ⭐ Featured QA Projects
 
 ### [QA Automation Framework](https://github.com/abuyanovski/qa-automation-framework)
@@ -28,24 +30,22 @@ An established portfolio framework combining SauceDemo UI automation with JSONPl
 
 ### [Playwright QA Automation Framework](https://github.com/abuyanovski/Playwright-QA-Automation-Framework)
 
-**Python · Playwright · pytest · ParaBank · Page Object Model**
+**Python · Playwright · pytest · API validation · GitHub Actions**
 
-An active automation project covering realistic online-banking workflows in ParaBank.
+An active QA automation project testing online-banking workflows in ParaBank, combining browser automation with authenticated API checks and financial data validation.
 
-**Currently implemented:**
+**Current evidence:**
 
-* Customer registration
-* Logout and returning-customer authentication
-* Savings-account creation
-* Funds transfers between accounts
-* Bill payment
-* Reusable page objects and dynamically generated test data
-* Smoke and regression markers
-* Test strategy, documented test cases, and a sample defect report
+* Six automated UI test functions covering nine pytest cases: registration, valid and invalid login, savings-account creation, funds transfers, and invalid bill payments
+* Parameterized negative testing, exact balance assertions, and API checks of transaction history
+* Two documented payment defects: zero-value payments creating transactions and negative payments incorrectly increasing account balances
+* Headless Chromium execution configured through GitHub Actions, with local JUnit reports, screenshots, and Playwright traces available on demand
+* Test strategy, test cases, and a dated validation record documenting expected and actual behavior
 
-**Planned next:** REST API coverage, cross-layer integration tests, CI execution, and automated reporting.
+**Next steps:** Independent test fixtures, standalone API and integration suites, reusable page objects, and automated CI reporting.
 
-➡️ **[Explore the current Playwright implementation](https://github.com/abuyanovski/Playwright-QA-Automation-Framework)**
+➡️ **[Explore the Playwright framework](https://github.com/abuyanovski/Playwright-QA-Automation-Framework)** · [View validation evidence](https://github.com/abuyanovski/Playwright-QA-Automation-Framework/blob/main/docs/validation-2026-11-16.md)
+
 
 ## QA Toolkit
 
