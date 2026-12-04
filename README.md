@@ -47,6 +47,12 @@ An active QA automation project testing online-banking workflows in ParaBank, co
 ➡️ **[Explore the Playwright framework](https://github.com/abuyanovski/Playwright-QA-Automation-Framework)** · [View validation evidence](https://github.com/abuyanovski/Playwright-QA-Automation-Framework/blob/main/docs/validation-2026-11-16.md)
 
 
+## Independent Research
+
+**[Organic Entropy Systems: A Framework for Bio-Inspired Post-Quantum Encryption](research/organic-entropy-systems.pdf)** (PDF, June 2025)
+
+An exploratory white paper on whether physical processes such as crystal growth can provide useful randomness for cryptography. It examines the limits of the idea, including noisy measurements, reproducibility, and synchronization. This is a research proposal, not a validated encryption scheme or a replacement for standardized post-quantum cryptography.
+
 ## QA Toolkit
 
 | Area          | Tools and Practices                                                      |
