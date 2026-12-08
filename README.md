@@ -8,7 +8,7 @@ I build hands-on QA projects that demonstrate both **working automation** and th
 
 ## ⭐ Featured QA Projects
 
-### [QA Automation Framework](https://github.com/abuyanovski/qa-automation-framework)
+### [Selenium QA Automation Framework](https://github.com/abuyanovski/qa-automation-framework)
 
 **Python · Selenium WebDriver · pytest · REST APIs · Page Object Model · GitHub Actions**
 
@@ -22,7 +22,7 @@ An established portfolio framework combining SauceDemo UI automation with JSONPl
 * Chrome and Firefox execution
 * Manual UI/API test documentation
 * GitHub Actions, HTML/Allure reporting, and automatic failure screenshots
-* Expected-failure coverage documenting known abnormal application behavior
+* Latest checkpoint: 13 passed and 1 expected failure that documents SauceDemo's `error_user` checkout behavior
 
 ➡️ **[Explore the Selenium and API framework](https://github.com/abuyanovski/qa-automation-framework)**
 
@@ -30,21 +30,22 @@ An established portfolio framework combining SauceDemo UI automation with JSONPl
 
 ### [Playwright QA Automation Framework](https://github.com/abuyanovski/Playwright-QA-Automation-Framework)
 
-**Python · Playwright · pytest · API validation · GitHub Actions**
+**Python · Playwright · pytest · Page Object Model · API validation · GitHub Actions**
 
 An active QA automation project testing online-banking workflows in ParaBank, combining browser automation with authenticated API checks and financial data validation.
 
 **Current evidence:**
 
-* Six automated UI test functions covering nine pytest cases: registration, valid and invalid login, savings-account creation, funds transfers, and invalid bill payments
-* Parameterized negative testing, exact balance assertions, and API checks of transaction history
-* Two documented payment defects: zero-value payments creating transactions and negative payments incorrectly increasing account balances
-* Headless Chromium execution configured through GitHub Actions, with local JUnit reports, screenshots, and Playwright traces available on demand
-* Test strategy, test cases, and a dated validation record documenting expected and actual behavior
+* Six UI test functions producing ten pytest cases: registration, valid and invalid login, savings-account creation, funds transfers, and five invalid bill-payment amounts
+* Page objects for every browser action, and a newly registered customer for each test, so any test runs alone and in any order
+* Exact balance assertions and authenticated API checks of balances and transaction history
+* Latest CI run (December 8, 2026): 6 passed and 4 failed on ParaBank defects. An invalid login opened a signed-in session, zero and negative payments were confirmed, and a `25abc` amount produced a generic server error
+* Headless Chromium in GitHub Actions, with retries when the public demo limits requests (HTTP 429); local JUnit reports, screenshots, and Playwright traces are available on demand
+* Test strategy, test cases, and dated verification results documenting expected and actual behavior
 
-**Next steps:** Independent test fixtures, standalone API and integration suites, reusable page objects, and automated CI reporting.
+**Next steps:** Additional login and bill-payment variations, standalone API and integration suites, and CI reports with failure-artifact uploads.
 
-➡️ **[Explore the Playwright framework](https://github.com/abuyanovski/Playwright-QA-Automation-Framework)** · [View validation evidence](https://github.com/abuyanovski/Playwright-QA-Automation-Framework/blob/main/docs/validation-2026-11-16.md)
+➡️ **[Explore the Playwright framework](https://github.com/abuyanovski/Playwright-QA-Automation-Framework)** · [View verification results](https://github.com/abuyanovski/Playwright-QA-Automation-Framework#verification-results)
 
 
 ## Independent Research
